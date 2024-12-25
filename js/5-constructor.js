@@ -67,25 +67,7 @@ Object.setPrototypeOf(c1, {
 })
 console.log(c1.constructor === c1)
 
-// 应用场景: Class 类继承
-// 而类本质上是构造函数的语法糖
-class Animal {
-  constructor(name) {
-    this.name = name
-  }
-}
-
-class Dog extends Animal {
-  constructor(name, breed) {
-    super(name)
-    this.breed = breed
-  }
-}
-
-const emo = new Dog("boqi", "英国短毛犬")
-console.log(emo.constructor === Dog)
-
-// 动态生成对象
+// 应用场景: 动态生成对象
 function Point(x, y) {
   this.x = x
   this.y = y

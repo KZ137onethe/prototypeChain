@@ -26,7 +26,9 @@
 
 所谓继承就是：在编程中，**继承**是指将特性从父代传递给子代，以便新代码可以重用并基于现有代码的特性进行构建。
 
-> 所有函数的原型指向Function.prototype
+> 所有函数的原型指向Function.prototype => [MDN - Function](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Function)
+>
+> <img src=".\.image\Function.png" alt="Function" style="zoom: 50%;" />
 
 #### 获取原型的方式
 
