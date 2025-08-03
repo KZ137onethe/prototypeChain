@@ -28,7 +28,7 @@
 
 > 所有函数的原型指向Function.prototype => [MDN - Function](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Function)
 >
-> <img src=".\.image\Function.png" alt="Function" style="zoom: 50%;" />
+> <img src="./.image/Function.png" alt="Function" style="zoom: 50%;" />
 
 #### 获取原型的方式
 
@@ -178,7 +178,7 @@ a.constructor === Function // 为什么呢？
 
 #### 原型-原型链终极图解
 
-![原型链](.\.image\原型链.png)
+![原型链](./.image/原型链.png)
 
 #### 手写new
 
